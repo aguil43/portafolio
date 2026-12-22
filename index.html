@@ -1,77 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/animations.css">
-    <link rel="stylesheet" href="./css/nav.css">
-    <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
-    <title>Portafolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Aguilar</title>
+<meta name="description" content="Portafolio de Pedro Aguilar, estudiante de Ingeniería en Sistemas Computacionales y mentor del equipo 8291 de FRC. Backend, inteligencia artificial, robótica e infraestructura.">
+<meta property="og:title" content="Pedro Aguilar">
+<meta property="og:description" content="Backend, inteligencia artificial, robótica e infraestructura.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aguil43.github.io/portafolio/">
+<link rel="icon" type="image/svg+xml" href="img/tag-8.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav>
-        <h1>Pedro Aguilar</h1>
-        <ul id="burger-icon">
-            <li class="spaces" id="one"></li>
-            <li class="spaces" id="two"></li>
-            <li class="spaces" id="three"></li>
-        </ul>
-        <ul id="options">
-            <li><a id="link1" href="#second">Sobre mi</a></li>
-            <li><a id="link2" href="#thirth">Contacto</a></li>
-            <li><a href="https://github.com/pa104305">Github</a></li>
-        </ul>
-    </nav>
-    <article>
-        <section id="first"><!--imagen de fondo-->
-            <h2>Estudiante en Sistemas <br>Computacionales e Informatcos</h2>
-            <p><a href="#second">Más sobre mí</a></p>
-        </section>
-        <section id="second">
-            <h2>¿Quien soy?</h2>
-            <p>
-                Soy un joven mexicano entusiasta de la 
-                informatica principalmente el desarrollo 
-                web y desarrollo de aplicaciones de 
-                escritorio, practicando a su vez el manejo
-                del sistema operativo GNU/Linux.
-            </p>
-            <br>
-            <p>
-                Con experiencia en una amplica cantidad de lenguajes
-                de programacion: <font color="purple">Python, Java, JavaScript. Lenguaje 
-                de etiquetas (HTML) y hojas de estilo en cascada (CSS).
-                Ademas de practica con Programa de control de versiones
-                (git) y código en la nube (GitHub)</font>.
-            </p>
-            <br>
-            <p>
-                Actualmente estudiando una carrera técnica en Sistemas Computacionales
-                e Informaticos, en el Bachillerato Técnico Industrial de la Laguna, una
-                escuela con gran prestigio y disciplina, ubicado en Torreón, Coahuila, México.
-            </p>
-        </section>
-        <section id="thirth">
-            <h2>Contacto</h2>
-            <p>Telefono: +52 871-266-7826</p>
-            <p>Email: aguilargarza43@gmail.com</p>
-            <a href="https://docs.google.com">Descarga mi CV</a>
-            <div id="logo"></div>
-        </section>
-    </article>
-    <footer>
-        <div id="net">
-            <a href="https://instagram.com/aguilargarza43?"><i class="nf nf-fa-instagram"></i></a>
-            <a href="https://www.facebook.com/profile.php?id=100027985461680"><i class="nf nf-fa-facebook_official"></i></a>
-            <a href="https://twitter.com/43Aguilar"><i class="nf nf-fa-twitter_square"></i></a>
-            <a href="https://www.linkedin.com/in/pedro-alejandro-garza-aguilar-138277286"><i class="nf nf-md-linkedin"></i></a>
-            <a href="https://github.com/pa104305"><i class="nf nf-fa-github"></i></a>
-        </div>
-        <a href="">CV</a>
-        <h3>&copy; Derechos reservados 2023-2024</h3>
-    </footer>
+<!-- Cada texto está dos veces: lang="es" y lang="en". El CSS muestra el que coincide con <html lang>. -->
+
+<header class="band">
+  <a class="name" href="#inicio">Pedro Aguilar</a>
+  <nav>
+    <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+    <a href="#robotica"><span lang="es">Robótica</span><span lang="en">Robotics</span></a>
+    <a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
+    <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+  </nav>
+  <button id="lang" type="button" hidden></button>
+</header>
+
+<main>
+<section class="hero band" id="inicio">
+  <div>
+    <h1>Pedro Aguilar</h1>
+    <p class="lead">
+      <span lang="es">Estudio Ingeniería en Sistemas Computacionales y soy mentor del equipo 8291 de FRC. Me dedico sobre todo a backend, inteligencia artificial, robótica e infraestructura.</span>
+      <span lang="en">I study Computer Systems Engineering and mentor FRC team 8291. I mostly work on backend, artificial intelligence, robotics and infrastructure.</span>
+    </p>
+    <p class="actions">
+      <a class="btn" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
+      <a class="btn line" href="https://github.com/aguil43">GitHub</a>
+    </p>
+  </div>
+  <figure>
+    <div class="scene">
+      <div class="tag" id="tag">
+        <img src="img/tag-8.svg" width="400" height="400" alt="AprilTag 36h11, ID 8">
+        <i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+    <figcaption>
+      <b>ID 8</b>
+      <span>yaw <output id="yaw">−24°</output></span>
+      <span>pitch <output id="pitch">8°</output></span>
+      <small>
+        <span lang="es">Un AprilTag: el robot lo ve con su cámara y calcula dónde está.</span>
+        <span lang="en">An AprilTag: the robot sees it on camera and works out where it is.</span>
+      </small>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="band" id="proyectos">
+  <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+  <p class="intro">
+    <span lang="es">Los tags de estos cuatro proyectos son el 8, el 2, el 9 y el 1: el número de mi equipo.</span>
+    <span lang="en">The tags on these four projects are 8, 2, 9 and 1: my team's number.</span>
+  </p>
+
+  <article>
+    <img class="id" src="img/tag-8.svg" width="140" height="140" alt="" loading="lazy">
+    <div>
+      <h3><a href="https://github.com/aguil43/Terxminator">Terxminator</a></h3>
+      <p>
+        <span lang="es">Terminal para tablets Android con SSH, archivos por SFTP y Neovim local. Las sesiones se acomodan en mosaico y se reconectan solas si se cae la red.</span>
+        <span lang="en">A terminal for Android tablets with SSH, SFTP files and local Neovim. Sessions tile on screen and reconnect on their own when the network drops.</span>
+      </p>
+      <p class="tech">Kotlin, Jetpack Compose</p>
+      <p class="note">
+        <span lang="es">Hecho con Claude Code: definí los objetivos, dirigí a los agentes y probé cada versión en una tablet real.</span>
+        <span lang="en">Built with Claude Code: I set the goals, directed the agents and tested each version on a real tablet.</span>
+      </p>
+    </div>
+    <div class="mosaic" aria-hidden="true">
+      <span>nvim</span><span>ssh</span><span>sftp</span>
+    </div>
+  </article>
+
+  <article>
+    <img class="id" src="img/tag-2.svg" width="140" height="140" alt="" loading="lazy">
+    <div>
+      <h3><a href="https://github.com/aguil43/NeuralNetwork">NeuralNetwork</a></h3>
+      <p>
+        <span lang="es">Redes neuronales paso a paso, entrenadas desde cero en una CPU: empieza con XOR en NumPy y llega a un mini-GPT en español y un asistente que consulta la documentación de FRC.</span>
+        <span lang="en">Neural networks step by step, trained from scratch on a CPU: it starts with XOR in NumPy and reaches a small Spanish GPT and an assistant that searches the FRC documentation.</span>
+      </p>
+      <p class="tech">Python, NumPy, PyTorch</p>
+      <p class="note">
+        <span lang="es">Hecho con Claude Code: definí los objetivos y dirigí a los agentes. El asistente usa además dos modelos ya entrenados.</span>
+        <span lang="en">Built with Claude Code: I set the goals and directed the agents. The assistant also uses two pretrained models.</span>
+      </p>
+    </div>
+    <dl>
+      <div><dt><span lang="es">Red de NumPy, dígitos de 8×8</span><span lang="en">NumPy network, 8×8 digits</span></dt><dd>95.0%</dd></div>
+      <div><dt><span lang="es">CNN, dígitos de MNIST</span><span lang="en">CNN, MNIST digits</span></dt><dd>98.97%</dd></div>
+      <div><dt><span lang="es">Asistente, página correcta entre las tres primeras</span><span lang="en">Assistant, right page in the top three</span></dt><dd>12/16</dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <img class="id" src="img/tag-9.svg" width="140" height="140" alt="" loading="lazy">
+    <div>
+      <h3><a href="https://github.com/aguil43/rebuilt2026">rebuilt2026</a></h3>
+      <p>
+        <span lang="es">Código del robot del equipo 8291 para REBUILT, la temporada 2026 de FRC. Es mi código de FRC más completo y el que mejor aplica el paradigma <em>command-based</em>.</span>
+        <span lang="en">Team 8291's robot code for REBUILT, the 2026 FRC season. It is my most complete FRC code and my best use of the command-based paradigm.</span>
+      </p>
+      <p class="tech">Java, WPILib, PathPlanner, Limelight</p>
+    </div>
+    <dl>
+      <div><dt>Drivetrain</dt><dd><span lang="es">tracción</span><span lang="en">driving</span></dd></div>
+      <div><dt>IntakeShooter</dt><dd><span lang="es">recoger y lanzar</span><span lang="en">intake and shooting</span></dd></div>
+      <div><dt>Hopper</dt><dd><span lang="es">almacenar</span><span lang="en">storage</span></dd></div>
+      <div><dt>Climber</dt><dd><span lang="es">escalar</span><span lang="en">climbing</span></dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <img class="id" src="img/tag-1.svg" width="140" height="140" alt="" loading="lazy">
+    <div>
+      <h3><a href="https://github.com/aguil43/camera-checker">camera-checker</a></h3>
+      <p>
+        <span lang="es">Entra a cada cámara IP Vivotek, revisa que haya grabado en los últimos 5 minutos y, si algo falla, avisa por correo con una captura de pantalla.</span>
+        <span lang="en">Signs in to each Vivotek IP camera, checks that it recorded in the last 5 minutes and, if something is wrong, sends an email alert with a screenshot.</span>
+      </p>
+      <p class="tech">Python, Playwright, SQLite</p>
+    </div>
+    <dl>
+      <div><dt>OFFLINE</dt><dd><span lang="es">no responde</span><span lang="en">unreachable</span></dd></div>
+      <div><dt>AUTH_FAILED</dt><dd><span lang="es">contraseña incorrecta</span><span lang="en">wrong password</span></dd></div>
+      <div><dt>NO_RECORDINGS</dt><dd><span lang="es">no está grabando</span><span lang="en">not recording</span></dd></div>
+      <div><dt>ERROR</dt><dd><span lang="es">fallo al revisar</span><span lang="en">check failed</span></dd></div>
+    </dl>
+  </article>
+
+  <h3 class="more"><span lang="es">Otros repositorios</span><span lang="en">Other repositories</span></h3>
+  <ul class="repos">
+    <li><a href="https://github.com/aguil43/assistance-generator">assistance-generator</a>
+      <span lang="es">Calcula retardos y faltas a partir del reloj checador y genera reportes en PDF. Python, FastAPI.</span>
+      <span lang="en">Works out late arrivals and absences from time clock data and creates PDF reports. Python, FastAPI.</span></li>
+    <li><a href="https://github.com/aguil43/inventario-cli">inventario-cli</a>
+      <span lang="es">Inventario de equipo de cómputo en la terminal, que también corre como servicio de Windows. C++, SQLite.</span>
+      <span lang="en">Computer equipment inventory in the terminal, which also runs as a Windows service. C++, SQLite.</span></li>
+    <li><a href="https://github.com/aguil43/FRC8291-ScoutingPASS">FRC8291-ScoutingPASS</a>
+      <span lang="es">Versión para el 8291 de la app de scouting del equipo 2451, PWNAGE. JavaScript.</span>
+      <span lang="en">Team 8291's fork of the scouting app by team 2451, PWNAGE. JavaScript.</span></li>
+  </ul>
+</section>
+
+<section class="band dark" id="robotica">
+  <div>
+    <h2>Golden Yellow Experience</h2>
+    <p>
+      <span lang="es">Es el equipo 8291 de FRC. Entré como alumno y hoy soy mentor. En el robot de 2026 trabajé con teoría de control (PID y <em>feedforward</em>) y con seguimiento de AprilTags.</span>
+      <span lang="en">This is FRC team 8291. I joined as a student and I'm now a mentor. On the 2026 robot I worked with control theory (PID and feedforward) and AprilTag tracking.</span>
+    </p>
+  </div>
+  <ol>
+    <li><b>2024</b><span lang="es">Alumno</span><span lang="en">Student</span></li>
+    <li><b>2025</b><span lang="es">Alumno</span><span lang="en">Student</span></li>
+    <li class="now"><b>2026</b><span lang="es">Mentor, hasta hoy</span><span lang="en">Mentor, to date</span></li>
+  </ol>
+</section>
+
+<section class="band split" id="sobre-mi">
+  <div>
+    <h2><span lang="es">Sobre mí</span><span lang="en">About me</span></h2>
+    <p>
+      <span lang="es">Estudio en el Tecnológico Nacional de México, campus La Laguna, y soy técnico en sistemas computacionales por el Bachillerato Técnico Industrial de La Laguna.</span>
+      <span lang="en">I study at Tecnológico Nacional de México, La Laguna campus, and hold a technical diploma in computer systems from Bachillerato Técnico Industrial de La Laguna.</span>
+    </p>
+    <p>
+      <span lang="es">Fuera de eso, me gustan los videojuegos y Linux: sigo aprendiendo Neovim y tengo pendiente migrar por completo a Arch.</span>
+      <span lang="en">Outside of that, I like video games and Linux: I'm still learning Neovim and have yet to move fully to Arch. My main language is Spanish, and I'm currently practicing my English.</span>
+    </p>
+  </div>
+  <dl>
+    <div><dt><span lang="es">Lenguajes</span><span lang="en">Languages</span></dt><dd>Java, Python, C++, JavaScript, PHP</dd></div>
+    <div><dt>Backend</dt><dd>Flask, FastAPI, SQLite</dd></div>
+    <div><dt><span lang="es">IA</span><span lang="en">AI</span></dt><dd>NumPy, PyTorch, <span lang="es">agentes con Claude Code</span><span lang="en">agents with Claude Code</span></dd></div>
+    <div><dt><span lang="es">Infraestructura</span><span lang="en">Infrastructure</span></dt><dd>Linux, Windows Server, Docker</dd></div>
+    <div><dt><span lang="es">Robótica</span><span lang="en">Robotics</span></dt><dd>WPILib</dd></div>
+    <div><dt><span lang="es">Herramientas</span><span lang="en">Tools</span></dt><dd>Git, GitHub, Neovim</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="band" id="contacto">
+  <div>
+    <h2><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
+    <a class="mail" href="mailto:aguilargarza43@gmail.com">aguilargarza43<wbr>@gmail.com</a>
+    <ul>
+      <li><a href="https://github.com/aguil43">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/pedro-alejandro-garza-aguilar-138277286">LinkedIn</a></li>
+      <li><a href="https://instagram.com/aguilargarza43">Instagram</a></li>
+      <li><a href="https://twitter.com/43Aguilar">X</a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=100027985461680">Facebook</a></li>
+    </ul>
+  </div>
+  <pre aria-hidden="true">
+      /\
+     /  \
+    /\   \
+   /      \
+  /   ,,   \
+ /   |  |  -\
+/_-''    ''-_\</pre>
+</footer>
+<script src="js/app.js"></script>
 </body>
-    <script src="./js/app.js"></script>
 </html>
